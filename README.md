@@ -40,7 +40,7 @@
 ### 📫 Connect With Me
 
 - 💼 LinkedIn: [Navnit Naman](https://www.linkedin.com/in/navnit-naman-624790368)
-- 📧 Email: navnitnaman641@gmail.com
+- 📧 Email: navneetnaman774@gmail.com
 
 ---
 
