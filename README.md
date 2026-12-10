@@ -25,7 +25,7 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🌾 [Kisanvision](https://github.com/navnitnaman/Kisanvision-) | AI crop doctor that helps Indian farmers detect crop diseases | TypeScript, AI |
+| 🌾 [Kisanvision](https://github.com/navnitnaman/Kisanvision) | AI crop doctor that helps Indian farmers detect crop diseases · [Live Demo](https://kisanvision-six.vercel.app) | TypeScript, AI |
 | 💍 [Niva Alankar](https://github.com/navnitnaman/nivaalankar) | Online jewellery store for earrings, bracelets, necklaces, rings and anklets | HTML, CSS |
 
 ---
